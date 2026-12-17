@@ -3,7 +3,7 @@
 A Streamlit application that lets users ask natural-language questions about a PDF and inspect the source pages used to generate each answer.
 
 Built with Python, Streamlit, LangChain, and Google Gemini, this project demonstrates a document-grounded question-answering workflow using Retrieval-Augmented Generation (RAG).
-
+ 
 ![App screenshot](screenshot.png)
 
 ## Contents
