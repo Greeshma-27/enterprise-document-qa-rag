@@ -4,7 +4,9 @@ A Streamlit application that lets users ask natural-language questions about a P
 
 Built with Python, Streamlit, LangChain, and Google Gemini, this project demonstrates a document-grounded question-answering workflow using Retrieval-Augmented Generation (RAG).
  
-![App screenshot](screenshot.png)
+<p align="center">
+  <img src="./Screenshot.webp" alt="Enterprise Document Q&A" width="850">
+</p>
 
 ## Contents
 - [Features](#features)
